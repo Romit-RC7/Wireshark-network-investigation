@@ -71,7 +71,7 @@ All practical investigations are supported by packet captures, screenshots, comm
 ### Module 03 — Protocol Analysis
 
 - [x] TCP — Transmission Control Protocol
-- [ ] UDP — User Datagram Protocol
+- [X] UDP — User Datagram Protocol
 - [ ] DNS — Domain Name System
 - [ ] DHCP — Dynamic Host Configuration Protocol
 - [ ] HTTP — Hypertext Transfer Protocol
@@ -109,7 +109,7 @@ All practical investigations are supported by packet captures, screenshots, comm
 | 01 | Lab Setup | Completed | [View Investigation](01-lab-setup/README.md) |
 | 02 | ARP and ICMP | Completed | [View Investigation](02-network-discovery/README.md) |
 | 03.1 | TCP | Completed | [View Investigation](03-protocol-analysis/tcp/README.md) |
-| 03.2 | UDP | Pending | — |
+| 03.2 | UDP | Completed | [View Investigation](03-protocol-analysis/udp/README.md) |
 | 03.3 | DNS | Pending | — |
 | 03.4 | DHCP | Pending | — |
 | 03.5 | HTTP | Pending | — |
@@ -374,3 +374,5 @@ Cybersecurity | Network Security | Defensive Security | SOC Analysis
 ### Capture Overview
 
 ![ARP Capture Overview](screenshots/arp-overview.png)
+- [UDP Command Reference](03-protocol-analysis/udp/COMMANDS.md)
+
